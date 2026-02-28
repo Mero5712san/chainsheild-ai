@@ -33,13 +33,13 @@ Traditional auditing systems are reactive and slow. ChainShield AI provides a pr
 
 ## Key Features
 
-✔ Real-time transaction monitoring
-✔ Dynamic fraud risk scoring
-✔ Rule-based anomaly detection
-✔ Machine learning-based fraud prediction
-✔ Supplier risk ranking
-✔ Multi-tier relationship graph visualization
-✔ Fraud alert generation system
+✔ Real-time transaction monitoring \
+✔ Dynamic fraud risk scoring\
+✔ Rule-based anomaly detection\
+✔ Machine learning-based fraud prediction\
+✔ Supplier risk ranking\
+✔ Multi-tier relationship graph visualization\
+✔ Fraud alert generation system\
 ✔ Role-based dashboard access
 
 ---
