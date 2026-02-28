@@ -169,11 +169,10 @@ ChainShield AI transforms traditional reactive auditing into proactive AI-powere
 # Team TechGrootX
 ### Team Members
 
-Jayanthan S K – Team Leader
-jayanthan212@gmail.com
-
 Merosan P – Backend & System Architecture
 merosan.se23@bitsathy.ac.in
+
+Jayanthan S K - cloud and devops jayanthan212@gmail.com
 
 Anuvarshini C T – Frontend Development & UI/UX
 anuvarshini.ct23@bitsathy.ac.in
